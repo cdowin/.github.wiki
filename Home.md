@@ -12,9 +12,9 @@ Blank issues are off. A reporter picks one form.
 
 | Form | Use it for |
 |---|---|
-| Bug | Something does not work as it should. Labelled `bug`. |
+| Bug | Something does not work as it should. Labeled `bug`. |
 | Feature | One outcome a player or reader can see. It sits in a milestone and holds tasks. |
-| Idea | A thought that is not work yet. It waits in the backlog. Labelled `idea`. |
+| Idea | A thought that is not work yet. It waits in the backlog. Labeled `idea`. |
 | Task | One step of a feature. One branch, one pull request. |
 
 ## Pull request template
